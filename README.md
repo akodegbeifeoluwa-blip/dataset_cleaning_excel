@@ -42,7 +42,7 @@ I cleaned a messy retail sales dataset (MMK pricing, five regions) in Excel so i
 ### 3. Delivery_Days contained impossible values
 
 * **Finding:** -1 values with no delivery date to verify them.
-* **Before and after:** ![Delivery_Days check](visuals/delivery_days.png)
+* **Before and after:** ![Delivery_Days check](visuals/delivery_day.png)
 * **Business Impact:** Left in, they would drag down average delivery time.
 
 ---
